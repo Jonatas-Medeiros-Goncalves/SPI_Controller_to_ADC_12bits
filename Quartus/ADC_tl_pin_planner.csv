@@ -14,7 +14,7 @@
 
 # Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
 # File: A:\JONATAS\MESTRADO\UFSC\LOGICA_PROGRAMAVEL_FPGA\PROJETOS_VHDL\SPI_Controller_to_ADC_12bits\Quartus\ADC_tl_pin_planner.csv
-# Generated on: Fri Nov 27 16:56:04 2026
+# Generated on: Wed Dec 02 12:58:48 2026
 
 # Note: The column header names should not be changed if you wish to import this .csv file into the Quartus Prime software.
 
@@ -25,4 +25,12 @@ ADC_DOUT,Input,PIN_A9,7,B7_N0,,,,,,
 ADC_SCLK,Output,PIN_B14,7,B7_N0,,,,,,
 CLK,Input,PIN_R8,3,B3_N0,,,,,,
 ENABLE,Input,PIN_M1,2,B2_N0,,,,,,
+OUT0,Output,PIN_L3,2,B2_N0,,,,,,
+OUT1,Output,PIN_B1,1,B1_N0,,,,,,
+OUT2,Output,PIN_F3,1,B1_N0,,,,,,
+OUT3,Output,PIN_D1,1,B1_N0,,,,,,
+OUT4,Output,PIN_A11,7,B7_N0,,,,,,
+OUT5,Output,PIN_B13,7,B7_N0,,,,,,
+OUT6,Output,PIN_A13,7,B7_N0,,,,,,
+OUT7,Output,PIN_A15,7,B7_N0,,,,,,
 RST,Input,PIN_J15,5,B5_N0,,,,,,

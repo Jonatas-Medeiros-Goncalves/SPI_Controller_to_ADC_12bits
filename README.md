@@ -2,7 +2,7 @@
 
 Controlador **SPI em VHDL** para aquisição sequencial de até **oito canais** do conversor **ADC128S022**, presente na placa **Terasic DE0-Nano**. O projeto contém a lógica digital destinada à FPGA, um **modelo comportamental do ADC** e um **testbench integrado** executado no **ModelSim 10.5b**.
 
-> **Status:** validação funcional realizada anteriormente com 10 frames e oito canais, incluindo mudança de entrada analógica simulada. A versão reorganizada nesta pasta troca **apenas nomes de entidade e forma de instanciação**; sua simulação deve ser executada novamente após a atualização. **Síntese, timing no TimeQuest e teste no hardware ainda estão pendentes.**
+> **Status:** validação prática com um teste inserindo uma tensão em um divisor resistivo, com R1 = 68 k$\Omega$ e R2 = 3,9 k$\Omega$, colocando a entrada do ADC no resistor de menor resistência e variando a tensão exercida sobre o circuito. A prática pode ser obervada no seguinte link: https://youtube.com/shorts/L5VYEIR_has . No vídeo, os LEDs representam os bits menos significativos do ADC de 12 bits, no vídeo é possível observar que com o aumentando da tensão o número binário aumenta. A versão reorganizada nesta pasta troca **apenas nomes de entidade e forma de instanciação**; sua simulação deve ser executada novamente após a atualização. **Síntese, timing no TimeQuest e teste no hardware não estão mais pendentes. Porém há uma possível melhoria, a qual seria poder selecionar um canal específico para ler.**
 
 ## Visão geral
 

@@ -13,7 +13,15 @@ ENTITY ADC_tl IS
 			ADC_DOUT   : IN  STD_LOGIC; -- saida do adc que vai para o fpga
 			ADC_CS     : OUT STD_LOGIC; -- chip select do adc
 			ADC_SCLK   : OUT STD_LOGIC; -- clock que vai para o adc
-			ADC_DIN    : OUT STD_LOGIC  -- saída da leitura do adc para o fpga
+			ADC_DIN    : OUT STD_LOGIC; -- saída da leitura do adc para o fpga
+			OUT0       : OUT STD_LOGIC;
+			OUT1       : OUT STD_LOGIC;
+			OUT2       : OUT STD_LOGIC;
+			OUT3       : OUT STD_LOGIC;
+			OUT4       : OUT STD_LOGIC;
+			OUT5       : OUT STD_LOGIC;
+			OUT6       : OUT STD_LOGIC;
+			OUT7       : OUT STD_LOGIC
     );
 END ENTITY ADC_tl;
 
@@ -66,4 +74,12 @@ BEGIN
 				DATA_VALID => data_valid_sig
 				);
 	data_unsigned <= UNSIGNED(data_out_sig);
+	OUT0          <= data_out_sig(0);
+	OUT1          <= data_out_sig(1);
+	OUT2          <= data_out_sig(2);
+	OUT3          <= data_out_sig(3);
+	OUT4          <= data_out_sig(4);
+	OUT5          <= data_out_sig(5);
+	OUT6          <= data_out_sig(6);
+	OUT7          <= data_out_sig(7);
 END ARCHITECTURE comportamento;
